@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This script (`ReaTeam_RPP-Parser.lua`) is about the most advanced third-party [REAPER](https://www.reaper.fm) .rpp project file parser.
+This script (`Development\\Parser\\ReaTeam_RPP-Parser.lua`) is about the most advanced third-party [REAPER](https://www.reaper.fm) .rpp project file parser.
 
 It is a Lua port of the parser used by [mrlimbic](https://github.com/mrlimbic/) on its acclaimed [Vordio](https://www.vordio.net) v6 software. It could be ported to other languages as well.
 
@@ -48,7 +48,7 @@ More complete examples in the `Reateam_RPP-Parser_test.lua` file.
 #### Working from .rpp file
 
 ```lua
-dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Parser\\Reateam_RPP-Parser.lua") -- Import the parser
+dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Development\\Parser\\Reateam_RPP-Parser.lua") -- Import the parser
 
 -- INPUT
 path = "TEST.rpp" -- Path to your initial .rpp
@@ -65,7 +65,7 @@ output_retval, output_message = WriteRPP(outputpath, root) -- Write to .rpp file
 #### Working from rpp chunk text
 
 ```lua
-dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Parser\\Reateam_RPP-Parser.lua") -- Import the parser
+dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Development\\Parser\\Reateam_RPP-Parser.lua") -- Import the parser
 
 root = StringifyRPPChunk(str) -- Parse the RPP text chunk
 
@@ -79,7 +79,7 @@ output_retval, output_message = WriteRPP(outputpath, root) -- Write to .rpp file
 #### Create a RPP from scratch
 
 ```lua
-dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Parser\\Reateam_RPP-Parser.lua") -- Import the parser
+dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Development\\Parser\\Reateam_RPP-Parser.lua") -- Import the parser
 
 root = CreateRPP() -- Create the root
 
