@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This script (`Development\\Parser\\ReaTeam_RPP-Parser.lua`) is about the most advanced third-party [REAPER](https://www.reaper.fm) .rpp project file parser.
+This script (`Development/Parser/ReaTeam_RPP-Parser.lua`) is about the most advanced third-party [REAPER](https://www.reaper.fm) .rpp project file parser.
 
 It is a Lua port of the parser used by [mrlimbic](https://github.com/mrlimbic/) on its acclaimed [Vordio](https://www.vordio.net) v6 software. It could be ported to other languages as well.
 
