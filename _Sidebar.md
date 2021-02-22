@@ -1,4 +1,4 @@
-- [REAPER RPP Project Parser and Generator](#reaper-rpp-project-parser-and-generator)
+
   * [Introduction](#introduction)
   * [Usage](#usage)
     + [Concepts](#concepts)
