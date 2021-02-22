@@ -169,5 +169,5 @@ Here is list of main functions provided by the parser. Other functions can be fo
 
 ## Links
 
-* [Cockos Forum Thread](https://forum.cockos.com/forumdisplay.php?f=3)
+* [CScript: Reateam RPP-Parser - Parse and Generate rpp files and text chunks  - Cockos Forum Thread](https://forum.cockos.com/showthread.php?t=249846)
 
