@@ -146,7 +146,7 @@ Here is list of main functions provided by the parser. Other functions can be fo
 * `RChunk:addNode(node)`
 * `RChunk:removeNode(node)`
 * `RChunk:StripGUID()`
-* `RChunk:copy(parent)`
+* `RChunk:copy(parent)` - Don't forget to delete any GUID
 * `ReadRPP(filename)`
 
 #### RToken methods
