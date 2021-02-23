@@ -8,12 +8,22 @@ It is a Lua port of the parser used by [mrlimbic](https://github.com/mrlimbic/) 
 
 It is shared and updated right on `Reateam/ReaScripts` [reapack](http://www.reapack.com) compatible and widely distributed repository to make it easily accessible by scripters.
 
+It doesn't rely on REAPER API so it can be used outside REAPER.
+
 ## Usage
 
 ### Concepts
 
 With this script, you can parse .rpp files or rpp text chunks, manipulate them extensively (any nodes, any value etc), stringify them and write them back to .rpp files. You can even create them from scratch.
-It doesn't rely on REAPER API so it can be used outside REAPER.
+
+In practice, this means you can build things like these examples:
+
+* a script to list all media sources used as active take in all .rpp files in a directory
+* a script to merge projects tracks from different .rpp into one
+* a script to create a project with tracks and items already in place, based on a CSV
+* an advanced diff checker for .rpp for advanced collaboration
+* a .rpp to converter toward other format
+* etc...
 
 Because it works with rpp format definition (data as written in the .rpp file definition), a good knowledge on this and State Chunk formatting are required. Meo-Ada Mesoptine various [State Chunk Documentations](https://github.com/Ultraschall/ultraschall-and-reaper-docs/tree/master/Docs) may be the more advanced doc available. Other State Chunk definitions can be found on [ReaTeam/Doc](https://github.com/ReaTeam/Doc/) repository.
 
