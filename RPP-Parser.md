@@ -25,7 +25,7 @@ In practice, this means you can build things like these examples:
 * a .rpp to converter toward other format
 * etc...
 
-Because it works with rpp format definition (data as written in the .rpp file definition), a good knowledge on this and State Chunk formatting are required. Meo-Ada Mesoptine various [State Chunk Documentations](https://github.com/Ultraschall/ultraschall-and-reaper-docs/tree/master/Docs) may be the more advanced doc available. Other State Chunk definitions can be found on [ReaTeam/Doc](https://github.com/ReaTeam/Doc/) repository.
+Because it works with rpp format definition (data as written in the .rpp file definition), a good knowledge on this and State Chunk formatting are required. Meo-Ada Mespotine various [State Chunk Documentations](https://github.com/Ultraschall/ultraschall-lua-api-for-reaper/tree/master/ultraschall_api/misc/misc_docs) may be the more advanced doc available. Other State Chunk definitions can be found on [ReaTeam/Doc](https://github.com/ReaTeam/Doc/) repository.
 
 The parser is very generic, object based, and so, flexible. The parser filer only have function for raw data manipulation (adding, delete, remove, updating, find etc), as shown on Definitions below. It is up to the user to write custom functions to actually do actual reaper stuff with it, and do the data sanitization. Extra files could be added to the Parser folder to pack some user made functions by category (items, tracks etc).
 
