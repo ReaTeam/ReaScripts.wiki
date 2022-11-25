@@ -8,7 +8,7 @@ It is a Lua port of the parser used by [mrlimbic](https://github.com/mrlimbic/) 
 
 It is shared and updated right on `Reateam/ReaScripts` [reapack](http://www.reapack.com) compatible and widely distributed repository to make it easily accessible by scripters.
 
-It doesn't rely on REAPER API so it can be used outside REAPER.
+It doesn't rely on REAPER API so it can be used outside REAPER (using [Lua Binaries](https://luabinaries.sourceforge.net/download.html) and call from shell/terminal for eg).
 
 ## Usage
 
