@@ -36,6 +36,7 @@
 
 (if few and 100% obvious – otherwise request changes or ask confirmation)
 
+- Script names not using sentence case
 - Any reapack-index validation errors
 - Bad/missing author prefix or file extensions (author prefix should match other submissions by the same user)
 - Characters in filenames illegal on Windows
@@ -45,8 +46,7 @@
 - Library files registered in the Action List (or vice-versa)
 - Miscategorized (wrong folder)
 - More than one version's worth of release notes in the changelog
-- Scripts names not using sentence case
-- Typos in filenames
+- Typos in filenames or metadata (including fixing Midi into MIDI)
 - Version number in the changelog
 - Incorrect paths to other package files in code
 - Old changelog leftover from a previous version
