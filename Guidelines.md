@@ -29,6 +29,7 @@
 
 - Discourage dependencies on script files from other packages (preferably bundle in the package instead) (exceptions: Lokasenna GUI, Scyte, Ultrashall)
 - Main file renamed (= new package), action/JSFX file renamed (= shortcut loss/broken projects...)
+- No changelog for update
 - Weirdly large version skip (eg. 2.1 -> 2.11, maybe the intent was 2.1.1)
 
 ## Silently edit
@@ -48,5 +49,6 @@
 - Typos in filenames
 - Version number in the changelog
 - Incorrect paths to other package files in code
+- Old changelog leftover from a previous version
 
 Can optionally comment on the code as a courtesy (not as a requirement for merging, packaging review is not a code review).
