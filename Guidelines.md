@@ -12,7 +12,7 @@
 
 - Version number not increased (unless changes to package-level metadata only)
 - Code designed in a way that freeze REAPER for ~>1s or unnecessarily risks user data
-- `@description` too far from the action filenames (hard to search)
+- Package display name too far from the action filenames (hard to search)
 - Exceedingly large version number in risk of eventually reaching the 16-bit limit
 - Externally-sourced files (except extensions and themes)
 - For extension and themes: external URL is not pinned to the specific version or does not forever permit download of historic versions for downgrading
