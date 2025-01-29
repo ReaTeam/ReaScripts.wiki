@@ -33,7 +33,7 @@
 (if few and 100% obvious – otherwise request changes or ask confirmation)
 
 - Any reapack-index validation errors
-- Bad/missing author prefix or file extensions
+- Bad/missing author prefix or file extensions (author prefix should match other submissions by the same user)
 - Characters in filenames illegal on Windows
 - Duplicate metadata header or misc metadata oddities
 - Incorrect Action List section(s)
