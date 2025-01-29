@@ -10,6 +10,7 @@
 
 ## Request changes
 
+- Code designed in a way that freeze REAPER for ~>1s or unnecessarily risks user data
 - `@description` too far from the action filenames (hard to search)
 - Exceedingly large version number in risk of eventually reaching the 16-bit limit
 - Externally-sourced files (except extensions and themes)
