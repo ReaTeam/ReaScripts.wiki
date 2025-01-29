@@ -10,6 +10,7 @@
 
 ## Request changes
 
+- `@description` too far from the action filenames (hard to search)
 - Exceedingly large version number in risk of eventually reaching the 16-bit limit
 - Externally-sourced files (except extensions and themes)
 - For extension and themes: external URL is not pinned to the specific version or does not forever permit download of historic versions for downgrading
@@ -34,7 +35,6 @@
 - Any reapack-index validation errors
 - Bad/missing author prefix or file extensions
 - Characters in filenames illegal on Windows
-- `@description` too far from the action filenames (hard to search)
 - Duplicate metadata header or misc metadata oddities
 - Incorrect Action List section(s)
 - Incorrect file type (eg. JSFX in a script package not marked as an effect in `@provides`)
