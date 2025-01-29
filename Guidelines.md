@@ -23,7 +23,7 @@
 - New version number lower than the previous (eg. 1.19 -> 1.2, maybe the intent was 1.20)
 - File installed on an unsupported platform (should be fixed to be cross-platform if possible, otherwise the file must only be installed on supported platforms via `@provides`)
 - ReaImGui with backward-compatibility disabled or bypassed
-- Unnecessarily heavy or installs huge amount of files
+- Unnecessarily heavy or installs huge amount of files (some users install everything!)
 
 ## Ask confirmation
 
