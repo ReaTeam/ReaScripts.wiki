@@ -24,7 +24,7 @@
 
 ## Ask confirmation
 
-- Main file renamed (= new package), action/JSFX/theme file renamed (= shortcut loss/broken projects...)
+- Main file renamed (= new package), action/JSFX file renamed (= shortcut loss/broken projects...)
 - Weirdly large version skip (eg. 2.1 -> 2.11, maybe the intent was 2.1.1)
 
 ## Silently edit
