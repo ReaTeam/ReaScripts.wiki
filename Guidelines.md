@@ -47,4 +47,4 @@
 - Version number in the changelog
 - Incorrect paths to other package files in code
 
-Can optionally comment on the code as a courtesy (not as a requirement for merging, not a code review).
+Can optionally comment on the code as a courtesy (not as a requirement for merging, packaging review is not a code review).
