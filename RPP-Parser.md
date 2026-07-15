@@ -77,7 +77,7 @@ output_retval, output_message = WriteRPP(outputpath, root) -- Write to .rpp file
 ```lua
 dofile(reaper.GetResourcePath() .. "\\Scripts\\Reateam Scripts\\Development\\RPP-Parser\\Reateam_RPP-Parser.lua") -- Import the parser
 
-root = StringifyRPPChunk(str) -- Parse the RPP text chunk
+root = StringifyRPPNode(str) -- Parse the RPP text chunk
 
 -- Do what you want
 
